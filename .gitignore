@@ -1,0 +1,66 @@
+# =====================
+# Python / Django
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+db.sqlite3
+local_settings.py
+
+# Media & Static files (collected files)
+media/
+staticfiles/
+
+# =====================
+# Environment & Secrets
+# =====================
+.env
+.env.*
+*.env
+.env.local
+*.key
+*.pem
+
+# =====================
+# Virtual Environment
+# =====================
+venv/
+env/
+ENV/
+.venv/
+
+# =====================
+# IDE / Editor / OS Files
+# =====================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# =====================
+# Test / Cache / Logs
+# =====================
+*.log
+*.pot
+*.pyc
+__pycache__/
+.coverage
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# =====================
+# Migrations cache (optional)
+# =====================
+# Uncomment below ONLY if you don't want to track migrations
+# */migrations/
