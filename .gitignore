@@ -64,3 +64,4 @@ coverage.xml
 # =====================
 # Uncomment below ONLY if you don't want to track migrations
 # */migrations/
+celeryresults.sqlite
